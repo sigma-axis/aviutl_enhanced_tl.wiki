@@ -99,7 +99,7 @@ enabled=1
 
 タイムライン左上の拡大率ゲージで，現在の拡大率の段階 (1 から 27) を数値でツールチップに表示します．
 
-![拡大率ゲージのツールチップ表示](TODO: image)
+![拡大率ゲージのツールチップ表示](https://github.com/user-attachments/assets/e6221e21-d854-4a7d-9731-17c246beff68)
 
 ##  `enabled`
 
