@@ -10,7 +10,7 @@
 
 ゲージの向きを4方向から選びます．
 
-![上下左右4方向に配置可能](TODO: image)
+![上下左右4方向に配置可能](https://github.com/user-attachments/assets/591ed6c6-26f9-4d61-889f-b71c1695a018)
 
 指定値は以下の通りです:
 
