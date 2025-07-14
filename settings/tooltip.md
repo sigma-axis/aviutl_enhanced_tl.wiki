@@ -78,7 +78,7 @@ text_color=-1
 
 タイムライン左上のシーン名表示で，シーン名が長すぎて表示されない場合にツールチップを表示します．
 
-![長いシーン名をツールチップで表示](TODO: image)
+![長いシーン名をツールチップで表示](https://github.com/user-attachments/assets/1e7e2dd0-bd11-4a25-a247-c16e239d688a)
 
 ##  `enabled`
 
@@ -120,7 +120,7 @@ enabled=1
 
 タイムライン上部の目盛り表示で，現在マウスカーソルがある点のフレーム数と時間を表示します．
 
-![目盛りのツールチップ表示](TODO: image)
+![目盛りのツールチップ表示](https://github.com/user-attachments/assets/cf187bc6-c9ea-485b-b040-ecde3d6d3c45)
 
 ##  `enabled`
 
@@ -148,7 +148,7 @@ frame_1_origin=1
 
 タイムライン左のレイヤー名表示で，レイヤー名が長すぎて全て表示されない場合にツールチップを表示します．
 
-![長いレイヤー名をツールチップで表示](TODO: image)
+![長いレイヤー名のツールチップ表示](https://github.com/user-attachments/assets/3dac4fb9-4dd0-4260-be7b-adc4455d6522)
 
 ##  `enabled`
 
@@ -179,7 +179,7 @@ centralize=0
 
 タイムライン上のオブジェクトにマウスカーソルを乗せたとき，そのオブジェクトに関する情報がツールチップで表示されます．
 
-![オブジェクト情報をツールチップで表示](TODO: image)
+![オブジェクト情報をツールチップで表示](https://github.com/user-attachments/assets/8d28e5dd-46c4-42ea-8862-7f2e37c88dc7)
 
 ##  `enabled`
 
@@ -205,7 +205,7 @@ max_filters=4
 
 タイムライン上でドラッグ操作をしているときに，ドラッグ内容に応じたツールチップを表示します．
 
-![ドラッグ中にツールチップ表示](TODO: image)
+![ドラッグ中にツールチップ表示](https://github.com/user-attachments/assets/1ef4a76a-c14c-4607-98fa-2482e0c66d22)
 
 ##  `enabled`
 
