@@ -4,7 +4,7 @@
 
 [ダウンロードはこちら．](https://github.com/sigma-axis/aviutl_enhanced_tl/releases)
 
-- この Wiki の記述内容はバージョン **v1.00-pre1** に基づきます．
+- この Wiki の記述内容はバージョン **v1.00** に基づきます．
 
 
 ##  機能紹介
