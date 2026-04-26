@@ -2,9 +2,16 @@
 
 拡張編集のタイムラインに対する操作を自由にカスタマイズできるプラグインです．[[リポジトリ](https://github.com/sigma-axis/aviutl_enhanced_tl)]
 
-[ダウンロードはこちら．](https://github.com/sigma-axis/aviutl_enhanced_tl/releases)
+[ダウンロードはこちら．](https://github.com/sigma-axis/aviutl_enhanced_tl/releases) [紹介動画はこちら．](https://www.nicovideo.jp/watch/sm45190275)
 
 - この Wiki の記述内容はバージョン **v1.00** に基づきます．
+
+
+##  お願い
+
+このプラグインを使った動画などでは，ニコニコの親作品にこのプラグインの紹介動画を登録してくれると嬉しいです．任意ではありますが，登録してくれたほうが励みになります．
+
+- 登録 ID: `sm45190275`
 
 
 ##  機能紹介
